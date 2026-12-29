@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rallycut",
+  "version": "1.1.0",
+  "description": "Create point-by-point tennis highlights from local match recordings. Review serves, cut pauses and export chaptered MP4 video.",
+  "keywords": [
+    "tennis",
+    "highlights",
+    "video editing",
+    "doubles",
+    "网球",
+    "逐分剪辑"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Rallycut",
+        "shortDescription": "AI Tennis Highlights Editor",
+        "developerName": "Rallycut",
+        "category": "Productivity",
+        "longDescription": "Turn a singles or doubles recording into a point-by-point highlight reel. Rallycut uses the current chat to review sampled frames, keeps second serves with the point and trims time spent collecting balls. Preview a game or export a chaptered MP4 with original audio. Distant players and obscured shots may need review. Designed for Mac with Python 3.9+, FFmpeg, ffprobe and an HEVC encoder. Media processing runs on your computer. Sampled images and match details are processed in the current chat.",
+        "capabilities": [
+          "Review match frames",
+          "Edit tennis points",
+          "Export chaptered MP4"
+        ],
+        "defaultPrompt": [
+          "Edit my tennis match into a point-by-point highlight reel.",
+          "先帮我剪第一局，保留一发、二发和每分结束后的自然反应。",
+          "Review my doubles match and flag any uncertain cuts."
+        ],
+        "brandColor": "#10513D",
+        "brandColorDark": "#D4FB64",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      },
+      "publication": {
+        "release_notes": "English and Chinese prompts, visual review of singles and doubles, and local MP4 export with game chapters.",
+        "translations": {
+          "zh-CN": {
+            "subtitle": "网球逐分集锦剪辑",
+            "description": "将单打或双打录像剪成逐分集锦。通过当前对话查看抽帧，从准备抛球开始，保留二发和得分反应，剪去捡球和等待。可先预览一局，再导出带原声和分局章节的 MP4。远端球员或遮挡可能需要复核。面向 Mac，需要 Python 3.9 以上版本、FFmpeg、ffprobe 和 HEVC 编码器。视频在本机处理，抽帧和比赛信息由当前对话处理。"
+          }
+        }
+      }
+    }
+  }
+}

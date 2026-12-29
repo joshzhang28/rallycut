@@ -1,0 +1,5 @@
+{
+ "name":"rallycut-community",
+ "interface":{"displayName":"Rallycut"},
+ "plugins":[{"name":"rallycut","source":{"source":"local","path":"./plugins/rallycut"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]
+}
